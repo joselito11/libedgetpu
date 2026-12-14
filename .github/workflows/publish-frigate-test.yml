@@ -38,5 +38,5 @@ jobs:
           push: true
           platforms: linux/amd64
           tags: |
-            ghcr.io/joselito11/frigate-coral-usb-test:5f9322c
+            ghcr.io/joselito11/frigate-coral-usb-test:cc1f840
             ghcr.io/joselito11/frigate-coral-usb-test:coral-native-timeout
