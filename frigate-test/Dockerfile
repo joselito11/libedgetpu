@@ -1,4 +1,4 @@
-FROM ghcr.io/blakeblackshear/frigate:0f1a484
+FROM ghcr.io/blakeblackshear/frigate:25b05aa
 
 COPY libedgetpu1-max_16.0tf2.19.1-1+coral1_amd64.deb /tmp/libedgetpu.deb
 
